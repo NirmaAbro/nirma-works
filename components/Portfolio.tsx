@@ -57,7 +57,7 @@ const work = [
       "Fixed a broken build and deployed the fix to AWS."]
   },
   {
-    role: "BSc Computer Science", org: "University of Sindh", when: "2021 to 2024", points: [
+    role: "BSc Computer Science", org: "University of Sindh", when: "2021 to 2025", points: [
       "Silver Medalist, ranked first among 118 graduates.",
       "Thesis: an AI-based personalised diet plan recommendation engine."]
   },
